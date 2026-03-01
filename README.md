@@ -1,4 +1,4 @@
-# CUPI Automation Assignment
+# Flipkart Automation Assignment
 
 ## Description
 This project automates Flipkart product search and cart functionality using Selenium (latest version with automatic driver detection).
@@ -41,7 +41,7 @@ git clone <your-repo-link>
 
 Navigate into folder:
 
-cd CUPI-Automation-Assignment
+cd Flipkart-Automation-Assignment
 
 Run the script:
 
